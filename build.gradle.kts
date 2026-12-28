@@ -72,7 +72,7 @@ tasks.build {
 }
 
 checkstyle {
-    toolVersion = "14.4.0"
+    toolVersion = "14.6.0"
     configDirectory = file("config/checkstyle")
 }
 
