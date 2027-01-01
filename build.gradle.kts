@@ -20,12 +20,12 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.4.1.build.93-beta")
+    compileOnly("io.papermc.paper:paper-api:26.4.1.build.103-beta")
     compileOnly("me.clip:placeholderapi:2.12.3")
 
     implementation("org.bstats:bstats-bukkit:3.2.1")
 
-    testImplementation("io.papermc.paper:paper-api:26.4.1.build.93-beta")
+    testImplementation("io.papermc.paper:paper-api:26.4.1.build.103-beta")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testImplementation("org.mockito:mockito-core:5.25.0")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
